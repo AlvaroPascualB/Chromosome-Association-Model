@@ -20,7 +20,7 @@ Output: `association_model_results.txt` and `association_model_centromere.csv`
 See the comment block at the top of `association_model.py`.
 
 ## Citation
-See `CITATION.cff` (Zenodo DOI: 10.5281/zenodo.25252017).
+See `CITATION.cff` (Zenodo DOI: 10.5281/zenodo.25252016).
 
 ## License
 MIT
